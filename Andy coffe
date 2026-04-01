@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Andy Premium</title>
+
+<style>
+body {
+    margin:0;
+    font-family: Arial;
+    color:white;
+}
+
+/* HERO */
+.hero {
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1 {
+    font-size:40px;
+}
+
+.hero span {
+    color:orange;
+}
+
+.btn {
+    margin:10px;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn1 {
+    background:white;
+    color:black;
+}
+
+.btn2 {
+    background:orange;
+    color:white;
+}
+
+/* MENU */
+.menu {
+    background:#f5f5f5;
+    color:black;
+    padding:30px;
+    text-align:center;
+}
+
+.menu-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.card {
+    background:white;
+    padding:15px;
+    border-radius:10px;
+}
+
+/* SPECIAL */
+.special {
+    padding:30px;
+    text-align:center;
+}
+
+.icon {
+    background:orange;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    margin:auto;
+}
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+    <h1>Coffee <span>Andy</span></h1>
+    <p>Kopi premium terbaik di Kediri</p>
+
+    <a href="#" class="btn btn1">Lihat Menu</a>
+    <a href="https://wa.me/6283845151008" class="btn btn2">Pesan Sekarang</a>
+</section>
+
+<section class="menu">
+    <h2>Menu Favorit</h2>
+
+    <div class="menu-grid">
+        <div class="card">
+            <h3>Espresso</h3>
+            <p>Rp15.000</p>
+        </div>
+
+        <div class="card">
+            <h3>Cappuccino</h3>
+            <p>Rp20.000</p>
+        </div>
+    </div>
+</section>
+
+<section class="special">
+    <h2>Keunggulan Kami</h2>
+
+    <div class="menu-grid">
+        <div>
+            <div class="icon"></div>
+            <h3>Kopi Premium</h3>
+        </div>
+
+        <div>
+            <div class="icon"></div>
+            <h3>Harga Terjangkau</h3>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
